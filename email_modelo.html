@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Radar de Concursos</title>
+<style>
+  @media only screen and (max-width: 480px) {
+    .borda { padding: 0 !important; }
+    .miolo { padding-left: 20px !important; padding-right: 20px !important; }
+    .manchete { font-size: 26px !important; }
+  }
+</style>
+</head>
+<body style="margin:0;padding:0;background:#f6f5f2;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:#44444f;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#f6f5f2;">
+<tr><td class="borda" align="center" style="padding:24px 12px;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="max-width:600px;background:#ffffff;">
+
+<!-- Faixa de destaque -->
+<tr><td style="height:6px;line-height:6px;font-size:0;background:#d4a017;">&nbsp;</td></tr>
+
+<!-- Abertura -->
+<tr><td class="miolo" style="padding:36px 40px 8px;">
+<p style="margin:0 0 14px;font-size:12px;font-weight:bold;letter-spacing:2px;color:#a67c0a;">RADAR DE CONCURSOS</p>
+<h1 class="manchete" style="margin:0 0 12px;font-size:30px;line-height:38px;color:#34343f;">Bom dia! ☕</h1>
+<p style="margin:0;font-size:17px;line-height:27px;color:#55555f;">{{subtitulo}}</p>
+</td></tr>
+
+<!-- Concursos -->
+<tr><td class="miolo" style="padding:8px 40px 0;">
+{{cartoes}}
+</td></tr>
+
+<!-- Rodapé -->
+<tr><td class="miolo" style="padding:28px 40px 36px;border-top:1px solid #ecebe7;">
+<p style="margin:0 0 10px;font-size:16px;font-weight:bold;color:#34343f;">📌 Antes de se inscrever</p>
+<p style="margin:0;font-size:14px;line-height:23px;color:#6f6f7a;">A dificuldade é uma estimativa automática. Confira sempre idade, requisitos, vagas e prazos no edital oficial.</p>
+<p style="margin:12px 0 0;font-size:14px;line-height:23px;color:#6f6f7a;">{{avisos}}</p>
+<p style="margin:20px 0 0;font-size:15px;color:#55555f;">Boa sorte e até amanhã! 💛</p>
+</td></tr>
+
+</table>
+</td></tr>
+</table>
+</body>
+</html>
+<!--INICIO_CARTAO
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+<tr><td style="padding:32px 0;border-top:1px solid #ecebe7;">
+<span style="display:inline-block;background:{{fundo}};color:{{cor}};font-size:12px;font-weight:bold;border-radius:20px;padding:5px 12px;">{{bolinha}} {{nivel}}</span>
+<h2 style="margin:16px 0 14px;font-size:21px;line-height:29px;color:#34343f;">{{emoji}} {{titulo}}</h2>
+<p style="margin:0 0 16px;font-size:17px;line-height:26px;color:#34343f;"><span style="border-bottom:3px solid #d4a017;font-weight:bold;">💰 {{salario}}</span></p>
+{{detalhes}}
+<p style="margin:16px 0 22px;font-size:16px;line-height:26px;color:#6f6f7a;">{{frase}}</p>
+<a href="{{link}}" style="display:inline-block;border:2px solid #d4a017;border-radius:30px;padding:11px 24px;font-size:15px;font-weight:bold;color:#44444f;text-decoration:none;">Ver edital &rarr;</a>
+<p style="margin:14px 0 0;font-size:12px;color:#9a9aa3;">Fonte: {{fonte}}</p>
+</td></tr>
+</table>
+FIM_CARTAO-->

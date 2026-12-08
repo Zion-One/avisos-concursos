@@ -1,0 +1,15 @@
+{
+  "idade": 23,
+  "areas": [
+    "administrativa",
+    "ti",
+    "juridica",
+    "engenharia",
+    "contabil"
+  ],
+  "escolaridade": "medio",
+  "salario_minimo": 2000,
+  "cidade": "Belém",
+  "uf": "PA",
+  "avisar_sem_novidades": true
+}
